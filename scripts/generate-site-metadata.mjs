@@ -31,7 +31,15 @@ const formatDate = (value) => {
     ? new Date(value)
     : new Date(numericValue < 1e12 ? numericValue * 1000 : numericValue);
 
-  return Number.isNaN(date.getTime()) ? "unknown" : date.toISOString().slice(0, 10);
+  if (Number.isNaN(date.getTime())) {
+    return "unknown";
+  }
+
+  const isoDate = typeof value === "string" ? value.match(/^(\d{4}-\d{2}-\d{2})(?:T|$)/)?.[1] : null;
+  const calendarDate = isoDate ? new Date(`${isoDate}T00:00:00.000Z`) : null;
+  return isoDate && calendarDate?.toISOString().slice(0, 10) === isoDate
+    ? isoDate
+    : date.toISOString().slice(0, 10);
 };
 
 const sourceCommit = process.env.CODEBUILD_RESOLVED_SOURCE_VERSION || "unknown";
