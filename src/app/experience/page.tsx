@@ -8,9 +8,18 @@ export const generateMetadata = () => ({
 
 const experiences = [
   {
+    name: "MomentumAI",
+    role: "Senior Platform Engineer",
+    years: "Dec 2026 - Present",
+    href: "/experience/momentumai",
+    logo: "/experience/momentumai/momentumai.png",
+    alt: "MomentumAI logo",
+    invert: true,
+  },
+  {
     name: "Lutron",
     role: "Senior DevOps Engineer",
-    years: "2024-Present",
+    years: "2024 - Dec 2026",
     href: "/experience/lutron",
     logo: "/experience/lutron/lutron.webp",
     alt: "Lutron logo",
@@ -19,7 +28,7 @@ const experiences = [
   {
     name: "Lutron",
     role: "Software Engineer",
-    years: "2023-2024",
+    years: "2023 - 2024",
     href: "/experience/lutron",
     logo: "/experience/lutron/lutron.webp",
     alt: "Lutron logo",
@@ -46,7 +55,7 @@ const experiences = [
   {
     name: "Hospitality Wifi",
     role: "Global Support Liaison",
-    years: "2020-2021",
+    years: "2020 - 2021",
     href: "/experience/hw",
     logo: "/experience/hw/hw.webp",
     alt: "Hospitality Wifi logo",
@@ -55,7 +64,7 @@ const experiences = [
   {
     name: "St. Mark's",
     role: "Sound and Technology Support",
-    years: "2017-2020",
+    years: "2017 - 2020",
     href: "/experience/stmarks",
     logo: "/experience/church/church.webp",
     alt: "St. Mark's logo",
@@ -64,7 +73,7 @@ const experiences = [
   {
     name: "Marathon",
     role: "IT and Engineering Explorers Program",
-    years: "2016-2017",
+    years: "2016 - 2017",
     href: "/experience/marathon",
     logo: "/experience/marathon/marathon.webp",
     alt: "Marathon Petroleum logo",
@@ -73,10 +82,7 @@ const experiences = [
 ];
 
 const timelineExperiences = experiences;
-const experienceCards = [
-  { ...experiences[0], role: "Senior Software Engineer, Central DevOps", years: "2023-Present" },
-  ...experiences.slice(2),
-];
+const experienceCards = experiences;
 
 export default function ExperiencePage() {
   return (
