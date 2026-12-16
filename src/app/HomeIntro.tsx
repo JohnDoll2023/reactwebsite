@@ -4,10 +4,10 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const FULL_TEXT = `>My name is John Doll and I graduated from Miami University
-  with a B.S. in Computer Science in May 2023. I started full-time with Lutron Electronics in 
-  Boynton Beach, Florida as a Systems Infrastructure Developer in June 2023. I completed my
-  Master's in Computer Science at the University of Illinois in August 2026. Now, I am a 
-  DevOps Engineer on the Central DevOps team.`;
+  with a B.S. in Computer Science in May 2023. I started with Lutron Electronics
+  as a Systems Infrastructure Developer in June 2023 and completed my
+  Master's in Computer Science at the University of Illinois in August 2026. Now, I am a
+  Senior Platform Engineer with MomentumAI.`;
 
 export default function HomeIntro() {
   const [displayedText, setDisplayedText] = useState("");

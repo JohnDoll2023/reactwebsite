@@ -12,7 +12,8 @@ const PROJECT_SLIDES = [
 ];
 
 const EXPERIENCE_SLIDES = [
-  { label: "Lutron", link: "/experience/lutron", summary: "I currently work at Lutron Electronics as a Senior DevOps Engineer on the Central DevOps Team." },
+  { label: "MomentumAI", link: "/experience/momentumai", summary: "I currently work at MomentumAI as a Senior Platform Engineer." },
+  { label: "Lutron", link: "/experience/lutron", summary: "I previously worked at Lutron Electronics departing in December 2026 as Senior DevOps Engineer." },
   { label: "Amazon (2022)", link: "/experience/amazon2022", summary: "My second Amazon internship, where I worked on machine learning project and built 3 mobile apps." },
   { label: "Amazon (2021)", link: "/experience/amazon2021", summary: "My first Amazon internship, focused on web app development for metric reporting." },
   { label: "Hospitality Wifi", link: "/experience/hw", summary: "My first internship where I installed, configured, and supported wireless networks for hospitality spaces." },

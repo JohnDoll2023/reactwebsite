@@ -24,6 +24,7 @@ const dropdowns = {
     ],
     experience: [
         { href: "/experience", label: "Experience Overview" },
+        { href: "/experience/momentumai", label: "MomentumAI" },
         { href: "/experience/lutron", label: "Lutron" },
         { href: "/experience/amazon2022", label: "Amazon (2022)" },
         { href: "/experience/amazon2021", label: "Amazon (2021)" },
